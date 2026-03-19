@@ -1,0 +1,83 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-md);
+}
+
+.card {
+  width: 100%;
+  max-width: 400px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+  margin-top: var(--spacing-xs);
+  margin-bottom: var(--spacing-lg);
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+  font-size: 0.875rem;
+}
+
+.requirements {
+  list-style: none;
+  margin-top: var(--spacing-sm);
+  font-size: 0.813rem;
+}
+
+.requirements li {
+  padding: 2px 0;
+}
+
+.requirements li::before {
+  display: inline-block;
+  width: 16px;
+  margin-right: 4px;
+}
+
+.met {
+  color: var(--color-success);
+}
+
+.met::before {
+  content: '\2713';
+}
+
+.unmet {
+  color: var(--color-text-tertiary);
+}
+
+.unmet::before {
+  content: '\2022';
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.checkboxLabel input[type="checkbox"] {
+  width: auto;
+}

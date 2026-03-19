@@ -1,0 +1,132 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.paymentCard {
+  padding: var(--spacing-sm) var(--spacing-md);
+}
+
+.paymentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.paymentChild {
+  display: block;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.paymentTerm {
+  display: block;
+  font-size: 0.813rem;
+  color: var(--color-text-secondary);
+}
+
+.paymentFooter {
+  display: flex;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-xs);
+  font-size: 0.813rem;
+  color: var(--color-text-secondary);
+}
+
+.paymentAmount {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.paymentMethod,
+.paymentDate {
+  color: var(--color-text-tertiary);
+}
+
+.cardItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-sm) var(--spacing-md);
+}
+
+.cardInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cardType {
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.cardNumber {
+  font-size: 0.875rem;
+  font-family: monospace;
+}
+
+.cardExpiry {
+  font-size: 0.813rem;
+  color: var(--color-text-secondary);
+}
+
+.cardActions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.summaryGrid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+}
+
+.summaryRow span:first-child {
+  color: var(--color-text-secondary);
+}
+
+.checkmark {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-success-light);
+  color: var(--color-success);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 auto var(--spacing-md);
+}
+
+.confirmAmount {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-xs);
+}
+
+.confirmDetail {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.checkboxLabel input[type="checkbox"] {
+  width: auto;
+}

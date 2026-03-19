@@ -1,0 +1,86 @@
+.profileInfo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.name {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.email {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.menuItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: inherit;
+  font-weight: 500;
+  font-size: 0.938rem;
+  transition: box-shadow 0.15s;
+}
+
+.menuItem:hover {
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.arrow {
+  color: var(--color-text-tertiary);
+}
+
+.requirements {
+  list-style: none;
+  margin-top: var(--spacing-sm);
+  font-size: 0.813rem;
+}
+
+.requirements li {
+  padding: 2px 0;
+}
+
+.requirements li::before {
+  display: inline-block;
+  width: 16px;
+  margin-right: 4px;
+}
+
+.met {
+  color: var(--color-success);
+}
+
+.met::before {
+  content: '\2713';
+}
+
+.unmet {
+  color: var(--color-text-tertiary);
+}
+
+.unmet::before {
+  content: '\2022';
+}
